@@ -10,7 +10,7 @@
 
 # Important Instructions
 
-- AI ka use karne per total  marks 0 ho jaayenge to please instructor ki help lein agar koi confusion ho to.
+- AI ka use karne per total  marks 0 ho jaayenge to please instructor ya consultant ki help lein agar koi confusion ho to.
 - Har sawaal ka answer JavaScript code mein likhna hai.
 - Har Answer ke baad Note: likh ker ek chhota sa note likhna hai.
 - JS file mein pehle Ans.1...etc likh ker kar sakte ho.
